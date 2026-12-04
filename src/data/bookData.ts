@@ -3,7 +3,7 @@
 import type { Book } from "./types";
 
 export const BOOK: Book = {
-  meta: { title: "Depois do Dashboard: Análise de Dados, IA e o Novo Profissional de BI", subtitle: "A análise de dados não acaba quando a máquina analisa. Ela muda de dono.", author: "José Cabral" },
+  meta: { title: "A Revolução dos Dados na Era da IA", subtitle: "O que a máquina absorve, o que sobra para você e como se tornar o profissional que ninguém substitui", author: "José Cabral" },
   chapters: [
     {
       id: "prefacio",

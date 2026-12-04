@@ -168,7 +168,7 @@ export function Sidebar({
           </button>
         </div>
         <p className="mt-2 text-xs leading-relaxed text-muted-foreground">
-          Depois do Dashboard — edição digital interativa.
+          A Revolução dos Dados na Era da IA — edição digital interativa.
         </p>
       </div>
 
