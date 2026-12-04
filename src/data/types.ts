@@ -1,0 +1,84 @@
+﻿export type BoxCategory =
+  | "caso"
+  | "trajetoria"
+  | "ia"
+  | "desafio"
+  | "referencias"
+  | "plano90"
+  | "passos"
+  | "licao"
+  | "portfolio"
+  | "citacao";
+
+export interface GlossaryEntry {
+  term: string;
+  alias: string;
+  definition: string;
+}
+
+export interface ChecklistItem {
+  id: string;
+  text: string;
+}
+
+export interface Checklist {
+  label: string;
+  items: ChecklistItem[];
+}
+
+export type BookBlock =
+  | { type: "heading"; id: string; level: number; text: string }
+  | { type: "paragraph"; id: string; text: string }
+  | { type: "quote"; id: string; text: string }
+  | { type: "list"; id: string; items: string[] }
+  | {
+      type: "box";
+      id: string;
+      category: BoxCategory;
+      title: string;
+      subtitle?: string;
+      rows: string[];
+      checklist?: Checklist;
+    }
+  | {
+      type: "figure";
+      id: string;
+      file: string;
+      caption: string;
+      alt: string;
+      explanation?: string;
+      question?: string;
+    }
+  | {
+      type: "question";
+      id: string;
+      title: string;
+      text: string;
+      storageKey: string;
+      showActions?: boolean;
+    };
+
+export interface ChapterNote {
+  term: string;
+  definition: string;
+}
+
+export interface Chapter {
+  id: string;
+  kind: "prefacio" | "capitulo" | "glossario" | "autor" | "aprenda-mais";
+  number: number | null;
+  label: string;
+  title: string;
+  tagline?: string;
+  wordCount: number;
+  readingMinutes: number;
+  blocks: BookBlock[];
+  notes: ChapterNote[];
+}
+
+export interface Book {
+  meta: { title: string; subtitle: string; author: string };
+  chapters: Chapter[];
+  glossary: GlossaryEntry[];
+  sumario: string[];
+}

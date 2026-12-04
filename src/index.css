@@ -1,0 +1,218 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ============================================================
+   DESIGN SYSTEM espelhado do portfólio
+   https://jose-cabral-perfil-profissional.lovable.app/#perfil
+   ============================================================ */
+
+:root {
+  --radius: 0.5rem;
+
+  --background: oklch(100% 0 0);
+  --foreground: oklch(22% 0.006 260);
+  --card: oklch(100% 0 0);
+  --card-foreground: var(--foreground);
+  --popover: oklch(100% 0 0);
+  --popover-foreground: var(--foreground);
+  --primary: oklch(46% 0.095 164);
+  --primary-foreground: oklch(100% 0 0);
+  --secondary: oklch(95% 0.003 260);
+  --secondary-foreground: var(--foreground);
+  --muted: oklch(96.9% 0.003 260);
+  --muted-foreground: oklch(51% 0.008 260);
+  --accent: oklch(94.5% 0.019 164);
+  --accent-foreground: var(--primary);
+  --border: oklch(90% 0.004 260);
+  --input: var(--border);
+  --ring: var(--primary);
+
+  --hero-surface: oklch(94.2% 0.005 260);
+  --header-surface: oklch(100% 0 0 / 0.88);
+
+  --ink: oklch(19% 0.003 260);
+  --ink-foreground: oklch(98% 0.002 260);
+  --ink-muted: oklch(74% 0.006 260);
+  --ink-accent: oklch(81% 0.093 164);
+  --ink-border: oklch(34% 0.004 260);
+
+  /* paleta de categorias — derivada dos chart tokens do portfólio */
+  --cat-caso: oklch(55% 0.11 230);
+  --cat-trajetoria: oklch(62% 0.12 70);
+  --cat-ia: oklch(52% 0.09 185);
+  --cat-desafio: oklch(55% 0.2 25);
+  --cat-plano90: oklch(46% 0.095 164);
+  --cat-referencias: oklch(51% 0.008 260);
+}
+
+.dark {
+  --background: oklch(19% 0.003 260);
+  --foreground: oklch(98% 0.002 260);
+  --card: oklch(24% 0.004 260);
+  --card-foreground: var(--foreground);
+  --popover: oklch(24% 0.004 260);
+  --popover-foreground: var(--foreground);
+  --primary: oklch(78% 0.1 164);
+  --primary-foreground: oklch(19% 0.003 260);
+  --secondary: oklch(23% 0.004 260);
+  --secondary-foreground: var(--foreground);
+  --muted: oklch(23% 0.004 260);
+  --muted-foreground: oklch(73% 0.006 260);
+  --accent: oklch(30% 0.03 164);
+  --accent-foreground: oklch(81% 0.093 164);
+  --border: oklch(34% 0.004 260);
+  --input: var(--border);
+  --ring: var(--primary);
+
+  /* superfície do hero deve acompanhar o tema (senão texto claro fica ilegível) */
+  --hero-surface: oklch(26% 0.005 260);
+  --header-surface: oklch(19% 0.003 260 / 0.88);
+
+  --cat-caso: oklch(74% 0.12 230);
+  --cat-trajetoria: oklch(79% 0.13 70);
+  --cat-ia: oklch(76% 0.1 185);
+  --cat-desafio: oklch(68% 0.18 25);
+  --cat-plano90: oklch(78% 0.1 164);
+  --cat-referencias: oklch(73% 0.006 260);
+}
+
+@theme inline {
+  --font-sans: "Manrope", ui-sans-serif, system-ui, -apple-system, sans-serif;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-hero: var(--hero-surface);
+  --color-ink: var(--ink);
+  --color-ink-foreground: var(--ink-foreground);
+  --color-ink-muted: var(--ink-muted);
+  --color-ink-accent: var(--ink-accent);
+  --color-ink-border: var(--ink-border);
+  --color-caso: var(--cat-caso);
+  --color-trajetoria: var(--cat-trajetoria);
+  --color-ia: var(--cat-ia);
+  --color-desafio: var(--cat-desafio);
+  --color-plano90: var(--cat-plano90);
+  --color-referencias: var(--cat-referencias);
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+/* ---------- conforto de leitura ---------- */
+html {
+  scroll-behavior: smooth;
+}
+
+html[data-font-size="p"] {
+  --reading-size: 15.5px;
+  --reading-leading: 1.72;
+}
+html[data-font-size="m"] {
+  --reading-size: 17.5px;
+  --reading-leading: 1.76;
+}
+html[data-font-size="g"] {
+  --reading-size: 20px;
+  --reading-leading: 1.8;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--primary);
+  color: var(--primary-foreground);
+}
+
+/* scrollbar discreta, alinhada ao sistema */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) transparent;
+}
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+*::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 999px;
+}
+
+/* termo de glossário interativo */
+.glossary-term {
+  position: relative;
+  color: var(--primary);
+  font-weight: 600;
+  cursor: help;
+  border-bottom: 1px dashed color-mix(in oklch, var(--primary) 55%, transparent);
+  transition: background-color 0.15s ease;
+  border-radius: 3px;
+  padding: 0 1px;
+}
+.glossary-term:hover,
+.glossary-term[data-open="true"] {
+  background: color-mix(in oklch, var(--primary) 14%, transparent);
+}
+
+@keyframes glossary-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+.glossary-pop {
+  animation: glossary-in 0.14s ease-out;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.animate-fade-in {
+  animation: fade-in 0.18s ease-out;
+}
+
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.animate-slide-up {
+  animation: slide-up 0.22s ease-out;
+}
