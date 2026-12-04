@@ -162,19 +162,21 @@ function BookFigureWrapper({
   );
 }
 
-/** Indica se um titulo e uma pergunta-guia (recebe o badge PERGUNTA-CHAVE). */
+/** Indica se um titulo e uma pergunta-guia (recebe destaque na margem). */
 function isQuestionHeading(text: string): boolean {
   return text.trim().endsWith("?");
 }
 
-const QUESTION_BADGE = (
-  <Badge
-    variant="outline"
-    className="ml-2 align-middle text-[9px] font-bold uppercase tracking-wider text-primary border-primary/40"
-  >
-    PERGUNTA-CHAVE
-  </Badge>
-);
+/** Numero da pergunta ("8-12.") em fonte menor, antes do texto. */
+function QuestionNumber({ text }: { text: string }) {
+  const m = text.match(/^(\d+(?:-\d+)?)\.\s+/);
+  if (!m) return null;
+  return (
+    <span className="mr-1.5 font-mono text-[0.72em] font-semibold text-muted-foreground">
+      {m[1]}.
+    </span>
+  );
+}
 
 /** Alternância manual Lido / Não lido no rodapé do capítulo. */
 function ReadToggle({
@@ -263,13 +265,13 @@ function BlockRenderer({
               className="scroll-mt-24 border-l-4 border-l-primary pt-2 pl-3"
             >
               <h3 className="text-[1.15em] font-bold">
+                <QuestionNumber text={block.text} />
                 <RichText
-                  text={block.text}
+                  text={block.text.replace(/^\d+(?:-\d+)?\.\s+/, "")}
                   glossary={glossary}
                   onOpenGlossary={onOpenGlossary}
                   boldLead={false}
                 />
-                {QUESTION_BADGE}
               </h3>
             </div>
           );
@@ -280,13 +282,13 @@ function BlockRenderer({
             className="scroll-mt-24 border-t border-border pt-5 first:border-t-0 first:pt-0 border-l-4 border-l-primary pl-3"
           >
             <h2 className="text-[1.35em] font-extrabold tracking-tight">
+              <QuestionNumber text={block.text} />
               <RichText
-                text={block.text}
+                text={block.text.replace(/^\d+(?:-\d+)?\.\s+/, "")}
                 glossary={glossary}
                 onOpenGlossary={onOpenGlossary}
                 boldLead={false}
               />
-              {QUESTION_BADGE}
             </h2>
           </div>
         );
