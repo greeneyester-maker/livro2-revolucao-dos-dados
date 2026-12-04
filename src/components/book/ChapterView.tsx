@@ -92,6 +92,7 @@ export function ChapterView({
           <BlockRenderer
             key={bl.id}
             block={bl}
+            chapterId={chapter.id}
             glossary={glossary}
             checked={checked}
             onToggleCheck={onToggleCheck}
@@ -178,6 +179,40 @@ function QuestionNumber({ text }: { text: string }) {
   );
 }
 
+/**
+ * Caixa branca: espaco para o leitor anotar a resposta ANTES de ler os
+ * paragrafos (formato das materias de estudo). Fica salva no navegador.
+ */
+function AnswerBox({ storageKey }: { storageKey: string }) {
+  const chave = "resposta-" + storageKey;
+  const [valor, setValor] = useState<string>(() => {
+    try {
+      return localStorage.getItem(chave) ?? "";
+    } catch {
+      return "";
+    }
+  });
+  return (
+    <div className="mt-2 mb-5 rounded-md border border-border bg-card p-3">
+      <textarea
+        value={valor}
+        onChange={(e) => {
+          setValor(e.target.value);
+          try {
+            localStorage.setItem(chave, e.target.value);
+          } catch {
+            /* navegacao privada: segue sem salvar */
+          }
+        }}
+        rows={3}
+        aria-label="Anote sua resposta antes de ler"
+        placeholder="Anote sua resposta antes de ler..."
+        className="w-full resize-none border-0 bg-transparent p-0 text-sm leading-relaxed text-foreground outline-none placeholder:text-muted-foreground/60 focus:ring-0"
+      />
+    </div>
+  );
+}
+
 /** Alternância manual Lido / Não lido no rodapé do capítulo. */
 function ReadToggle({
   isRead,
@@ -244,6 +279,7 @@ function ChapterHeader({ chapter }: { chapter: Chapter }) {
 
 function BlockRenderer({
   block,
+  chapterId,
   glossary,
   checked,
   onToggleCheck,
@@ -251,6 +287,7 @@ function BlockRenderer({
 }: {
   block: BookBlock;
   glossary: GlossaryEntry[];
+  chapterId: string;
   checked: Record<string, boolean>;
   onToggleCheck: (id: string, value: boolean) => void;
   onOpenGlossary: (term: string) => void;
@@ -260,11 +297,8 @@ function BlockRenderer({
       if (isQuestionHeading(block.text)) {
         if (block.level >= 3) {
           return (
-            <div
-              id={block.id}
-              className="scroll-mt-24 border-l-4 border-l-primary pt-2 pl-3"
-            >
-              <h3 className="text-[1.15em] font-bold">
+            <div id={block.id} className="scroll-mt-24 pt-3">
+              <h3 className="text-[1.02em] font-medium text-muted-foreground">
                 <QuestionNumber text={block.text} />
                 <RichText
                   text={block.text.replace(/^\d+(?:-\d+)?\.\s+/, "")}
@@ -273,24 +307,23 @@ function BlockRenderer({
                   boldLead={false}
                 />
               </h3>
+              <AnswerBox storageKey={chapterId + "-" + block.id} />
             </div>
           );
         }
         return (
-          <div
+          <h2
             id={block.id}
-            className="scroll-mt-24 border-t border-border pt-5 first:border-t-0 first:pt-0 border-l-4 border-l-primary pl-3"
+            className="scroll-mt-24 mt-8 border-l-4 border-l-primary bg-primary/5 py-2 pl-3 pr-2 text-[1.28em] font-extrabold tracking-tight first:mt-0"
           >
-            <h2 className="text-[1.35em] font-extrabold tracking-tight">
-              <QuestionNumber text={block.text} />
-              <RichText
-                text={block.text.replace(/^\d+(?:-\d+)?\.\s+/, "")}
-                glossary={glossary}
-                onOpenGlossary={onOpenGlossary}
-                boldLead={false}
-              />
-            </h2>
-          </div>
+            <QuestionNumber text={block.text} />
+            <RichText
+              text={block.text.replace(/^\d+(?:-\d+)?\.\s+/, "")}
+              glossary={glossary}
+              onOpenGlossary={onOpenGlossary}
+              boldLead={false}
+            />
+          </h2>
         );
       }
       if (block.level >= 3) {
@@ -308,7 +341,7 @@ function BlockRenderer({
       return (
         <h2
           id={block.id}
-          className="scroll-mt-24 border-t border-border pt-5 text-[1.35em] font-extrabold tracking-tight first:border-t-0 first:pt-0"
+          className="scroll-mt-24 mt-8 border-l-4 border-l-primary bg-primary/5 py-2 pl-3 pr-2 text-[1.28em] font-extrabold tracking-tight first:mt-0"
         >
           <RichText
             text={block.text}
@@ -427,6 +460,7 @@ function AuthorPage({
           <BlockRenderer
             key={bl.id}
             block={bl}
+            chapterId={chapter.id}
             glossary={glossary}
             checked={{}}
             onToggleCheck={() => {}}
