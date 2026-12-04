@@ -198,16 +198,26 @@ function AnswerBox({ storageKey }: { storageKey: string }) {
         value={valor}
         onChange={(e) => {
           setValor(e.target.value);
+          // a caixa cresce conforme a pessoa escreve
+          const el = e.target;
+          el.style.height = "auto";
+          el.style.height = el.scrollHeight + "px";
           try {
             localStorage.setItem(chave, e.target.value);
           } catch {
             /* navegacao privada: segue sem salvar */
           }
         }}
-        rows={3}
+        ref={(el) => {
+          if (el) {
+            el.style.height = "auto";
+            el.style.height = el.scrollHeight + "px";
+          }
+        }}
+        rows={1}
         aria-label="Anote sua resposta antes de ler"
         placeholder="Anote sua resposta antes de ler..."
-        className="w-full resize-none border-0 bg-transparent p-0 text-sm leading-relaxed text-foreground outline-none placeholder:text-muted-foreground/60 focus:ring-0"
+        className="w-full min-h-[1.6em] resize-none overflow-hidden border-0 bg-transparent p-0 text-sm leading-relaxed text-foreground outline-none placeholder:text-muted-foreground/60 focus:ring-0"
       />
     </div>
   );
@@ -424,11 +434,11 @@ function NotesBlock({ chapter }: { chapter: Chapter }) {
       <h3 className="mb-3 text-sm font-bold uppercase tracking-wide text-muted-foreground">
         Notas de rodapé — {chapter.label}
       </h3>
-      <dl className="space-y-2 text-[0.85em]" style={{ fontSize: "calc(var(--reading-size) * 0.85)" }}>
+      <dl className="space-y-2.5 text-[0.85em]" style={{ fontSize: "calc(var(--reading-size) * 0.85)" }}>
         {chapter.notes.map((n, i) => (
-          <div key={i} className="flex gap-2">
-            <dt className="font-semibold text-primary">{n.term}:</dt>
-            <dd className="text-muted-foreground">{n.definition}</dd>
+          <div key={i}>
+            <dt className="font-semibold text-primary">{n.term}</dt>
+            <dd className="mt-0.5 leading-relaxed text-muted-foreground">{n.definition}</dd>
           </div>
         ))}
       </dl>
