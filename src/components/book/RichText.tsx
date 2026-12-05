@@ -1,10 +1,12 @@
 import type { GlossaryEntry } from "@/data/types";
-import { parseRichText } from "@/lib/richText";
-import { GlossaryTerm } from "./GlossaryTerm";
+import { BOOK } from "@/data/bookData";
+import { parseRichText, type CompanyLabel } from "@/lib/richText";
+import { GlossaryTerm, CompanyLabelTerm } from "./GlossaryTerm";
 
 interface RichTextProps {
   text: string;
   glossary: GlossaryEntry[];
+  companies?: CompanyLabel[];
   onOpenGlossary?: (term: string) => void;
   /** Coloca em negrito o rótulo antes de ":" (ligado em parágrafos, listas e boxes). */
   boldLead?: boolean;
@@ -18,7 +20,7 @@ const EXPLICIT_LABELS = [
 ];
 
 /**
- * Detecta subtítulo embutido no início do texto (ex.: "Geração 2 — BI visual e
+ * Detecta subtítulo embutido no início do texto (ex.: "Geração 2 - BI visual e
  * self-service*:"). Retorna o rótulo (com os dois-pontos) e o restante.
  */
 function splitEmbeddedLabel(
@@ -34,16 +36,17 @@ function splitEmbeddedLabel(
   const core = text.slice(0, idx);
   if (core.length < 2 || core.length > 48) return null;
   if (/[.!?]$/.test(core)) return null; // não termina com pontuação final
-  if (/^["“]/.test(core)) return null; // não começa com aspas
+  if (/^[""]/.test(core)) return null; // não começa com aspas
   if (/^http/i.test(core)) return null; // não é URL
   if (/[0-9]$/.test(core)) return null; // não termina com dígito
   return { label: text.slice(0, idx + 1), rest: text.slice(idx + 1) };
 }
 
-/** Renderiza texto com termos de glossário interativos (marcas * do livro). */
+/** Renderiza texto com termos de glossário e etiquetas de empresa interativos. */
 export function RichText({
   text,
   glossary,
+  companies = BOOK.companyLabels,
   onOpenGlossary,
   boldLead = true,
 }: RichTextProps) {
@@ -56,6 +59,7 @@ export function RichText({
           <RichText
             text={split.label}
             glossary={glossary}
+            companies={companies}
             onOpenGlossary={onOpenGlossary}
             boldLead={false}
           />
@@ -63,6 +67,7 @@ export function RichText({
         <RichText
           text={split.rest}
           glossary={glossary}
+          companies={companies}
           onOpenGlossary={onOpenGlossary}
           boldLead={false}
         />
@@ -70,7 +75,7 @@ export function RichText({
     );
   }
 
-  const parts = parseRichText(text, glossary);
+  const parts = parseRichText(text, glossary, companies);
   return (
     <>
       {parts.map((p, i) =>
@@ -81,6 +86,8 @@ export function RichText({
             entry={p.entry}
             onOpenGlossary={onOpenGlossary}
           />
+        ) : p.kind === "company" ? (
+          <CompanyLabelTerm key={`${p.value}-${i}`} display={p.value} label={p.label} />
         ) : (
           <span key={i}>{p.value}</span>
         ),

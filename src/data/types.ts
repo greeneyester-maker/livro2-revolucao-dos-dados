@@ -10,6 +10,11 @@ export type BoxCategory =
   | "portfolio"
   | "citacao";
 
+export interface CompanyLabel {
+  company: string;
+  label: string;
+}
+
 export interface GlossaryEntry {
   term: string;
   alias: string;
@@ -81,5 +86,6 @@ export interface Book {
   meta: { title: string; subtitle: string; author: string };
   chapters: Chapter[];
   glossary: GlossaryEntry[];
+  companyLabels: CompanyLabel[];
   sumario: string[];
 }

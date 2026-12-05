@@ -1,4 +1,4 @@
-import { ArrowLeft, ArrowRight, BookOpenCheck, Check, Circle, Clock3, ExternalLink, FileText, HeartHandshake, Lock, Star } from "lucide-react";
+import { ArrowLeft, ArrowRight, BookOpenCheck, Check, Circle, Clock3, Eye, ExternalLink, FileText, HeartHandshake, Lock, Star } from "lucide-react";
 import { useState } from "react";
 import type { BookBlock, Chapter, GlossaryEntry } from "@/data/types";
 import { Badge } from "@/components/ui/badge";
@@ -17,6 +17,7 @@ import { FIGURE_SOURCES } from "@/data/figures";
 import { PixModal } from "./PixModal";
 import { cn } from "@/lib/utils";
 import { isChapterLocked } from "@/lib/pix";
+import { useFocusMode } from "@/lib/focusMode";
 
 interface ChapterViewProps {
   chapter: Chapter;
@@ -250,6 +251,50 @@ function ReadToggle({
   );
 }
 
+/** No Modo Foco, os quadros de apoio ficam ocultos (com botao para revezar). */
+function FocusBox({
+  block,
+  glossary,
+  checked,
+  onToggleCheck,
+  onOpenGlossary,
+}: {
+  block: BookBlock & { type: "box" };
+  glossary: GlossaryEntry[];
+  checked: Record<string, boolean>;
+  onToggleCheck: (id: string, value: boolean) => void;
+  onOpenGlossary: (term: string) => void;
+}) {
+  const focus = useFocusMode();
+  const [revealed, setRevealed] = useState(false);
+  if (!focus || revealed) {
+    return (
+      <BoxCard
+        block={block}
+        glossary={glossary}
+        checked={checked}
+        onToggleCheck={onToggleCheck}
+        onOpenGlossary={onOpenGlossary}
+      />
+    );
+  }
+  return (
+    <div
+      id={block.id}
+      className="scroll-mt-24 flex flex-wrap items-center justify-between gap-3 rounded-lg border border-dashed border-border bg-muted/40 px-4 py-3"
+    >
+      <span className="text-sm text-muted-foreground">
+        <span className="font-semibold text-foreground">{block.title}</span> oculto pelo Modo
+        Foco
+      </span>
+      <Button variant="outline" size="sm" className="gap-1.5 text-xs" onClick={() => setRevealed(true)}>
+        <Eye className="h-3.5 w-3.5" />
+        Ver quadro
+      </Button>
+    </div>
+  );
+}
+
 function ChapterHeader({ chapter }: { chapter: Chapter }) {
   return (
     <header className="border-b border-border pb-6">
@@ -378,12 +423,30 @@ function BlockRenderer({
           />
         </h2>
       );
-    case "paragraph":
+    case "paragraph": {
+      const m = block.text.match(/^(\d+)\.\s+/);
+      const corpo = m ? block.text.slice(m[0].length) : block.text;
+      if (!m) {
+        return (
+          <p id={block.id} className="scroll-mt-24">
+            <RichText text={corpo} glossary={glossary} onOpenGlossary={onOpenGlossary} />
+          </p>
+        );
+      }
       return (
-        <p id={block.id} className="scroll-mt-24">
-          <RichText text={block.text} glossary={glossary} onOpenGlossary={onOpenGlossary} />
+        <p id={block.id} className="scroll-mt-24 grid grid-cols-[1.9rem_1fr] gap-3">
+          <span
+            aria-hidden="true"
+            className="pt-[0.2em] text-right font-mono text-[0.78em] font-bold leading-relaxed text-muted-foreground/60"
+          >
+            {m[1]}
+          </span>
+          <span className="min-w-0">
+            <RichText text={corpo} glossary={glossary} onOpenGlossary={onOpenGlossary} />
+          </span>
         </p>
       );
+    }
     case "quote":
       return (
         <blockquote
@@ -412,6 +475,17 @@ function BlockRenderer({
         </ul>
       );
     case "box":
+      if (block.category !== "referencias" && block.category !== "licao") {
+        return (
+          <FocusBox
+            block={block}
+            glossary={glossary}
+            checked={checked}
+            onToggleCheck={onToggleCheck}
+            onOpenGlossary={onOpenGlossary}
+          />
+        );
+      }
       return (
         <BoxCard
           block={block}
