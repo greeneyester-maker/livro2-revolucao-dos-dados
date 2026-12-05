@@ -4,9 +4,21 @@
 ---
 ## Duas telas, dois números
 ### Se dois sistemas dão dois números para a mesma pergunta, qual deles você levaria para a reunião?
-O diretor financeiro abre o painel gerado pelo novo assistente de IA. Está bonito: dois gráficos, uma conclusão em destaque, atualizado em tempo real. Ele olha o número da margem. Depois abre a planilha mestra dele, a mesma que usa há seis anos. O número é outro — 3,4 pontos de diferença. Ele faz a pergunta que toda diretoria vai fazer na era dos agentes: "qual dos dois está certo?" Ninguém na sala sabe responder na hora. E é exatamente esse o problema. Não a máquina errada — a **confiança** sem base.
+O diretor financeiro abre o painel gerado pelo novo assistente de IA. Está bonito: dois gráficos, uma conclusão em destaque, atualizado em tempo real. Ele olha o número da margem. Depois abre a planilha mestra dele, a mesma que usa há seis anos. O número é outro — 3,4 pontos de diferença. Ele faz a pergunta que toda diretoria vai fazer na era dos agentes: "qual dos dois está certo?" Ninguém na sala sabe responder na hora. E é exatamente esse o problema. Não a máquina errada — a **confiança** sem base. A resposta curta para a pergunta que abre o estudo: nenhum dos dois está provado, e provar qual deles sobrevive é o seu ofício. Ele faz a pergunta que toda diretoria vai fazer na era dos agentes: "qual dos dois está certo?" Ninguém na sala sabe responder na hora. E é exatamente esse o problema. Não a máquina errada — a **confiança** sem base.
 
 ---
+## O custo da confiança quebrada
+
+### Se ninguém confia no número, quanto a empresa peraga por isso?
+
+Confiança é um ativo com preço, e ele aparece na conta de três formas. A primeira é o tempo: cada vez que dois números discordam, alguém para de trabalhar para descobrir qual vale. Uma hora de reunião de seis pessoas custa o equivalente a um dia inteiro de trabalho de uma delas — e ela foi gasta comparando planilha, não decidindo nada.
+
+A segunda forma é a velocidade da decisão. Quando a diretoria desconfia do número, ela adia. E adiar tem preço: a campanha que não sai no mês, o estoque que não é reposicionado, o desconto que não é aprovado. O custo da desconfiança raramente aparece no relatório — aparece na oportunidade que passou.
+
+A terceira forma é a mais perigosa: a decisão tomada mesmo assim. Sem confiança no número, o diretor escolhe com o instinto e justifica depois com o dado que calhou de estar na tela. É assim que uma empresa entra num projeto de oito milhões convencida de que a análise apoiou.
+
+Some as três e você tem o argumento deste estudo: confiança não é luxo de purista. É infraestrutura de decisão — e é a parte que a IA não gera, só consome.
+
 ## A crise de confiança é anterior à IA
 ### A desconfiança nos números nasceu com a IA — ou só ficou mais rápida?
 Antes que alguém culpe a tecnologia pela desconfiança, olhe os números. A edição de 2025 do relatório da Precisely com a Drexel University — pesquisa anual publicada em setembro de 2024, com mais de 550 profissionais de dados e analytics — mostrou que **67% não confiam completamente** nos dados que usam para decidir — um salto em relação aos 55% do ano anterior. E apenas **12%** dizem que seus dados estão prontos para iniciativas de IA. Ou seja: a desconfiança já existia. O que a IA fez foi **aumentar a temperatura** — porque a produção ficou rápida, e erro rápido é erro em escala. Um relatório errado feito à mão demora; um relatório errado feito por agente se multiplica por cinquenta telas antes do café da manhã.
@@ -21,6 +33,18 @@ Diferente da alucinação de texto, que costuma ser absurda e fácil de detectar
 4. **Plausibilidade excessiva.** O número confirma exatamente o que todos queriam ouvir. Desconfie quando a realidade cooperar demais com a expectativa.
 O mais perigoso dos quatro é o último. Erro absurdo gera discussão. Erro plausível gera decisão — e decisão errada custa caro.
 ---
+## Os quatro sinais, com exemplo
+
+### Como os quatro sinais da alucinação analítica aparecem no dia a dia?
+
+O sinal da **precisão suspeita** é o mais fácil de pegar. Um relatório diz que a ruptura subiu 23,7% — com uma casa decimal, numa métrica que nunca teve casa decimal na história da empresa. Número redondo demais e preciso demais ao mesmo tempo é assinatura de quem não sabe o que está medindo.
+
+O sinal da **resposta que muda** é o mais comum. A mesma pergunta sobre a margem, feita na segunda e na quinta, devolve 22,7% e 19,4%. A máquina não está mentindo: ela está escolhendo, a cada pergunta, uma entre várias definições possíveis — sem contar qual escolheu. Esse é o sintoma clássico da definição não certificada, que veremos em detalhes no Estudo 6.
+
+O sinal da **fonte e frescor ausentes** é o mais ignorado. Ninguém sabe dizer quando o dado foi carregado, por qual processo, nem de que sistema ele veio. Um número sem linhagem não é um número: é uma opinião com formatação.
+
+O quarto sinal é o mais perigoso: a **plausibilidade excessiva**. O número confirma exatamente o que todos queriam ouvir. Erro absurdo gera discussão; erro plausível gera decisão — e decisão errada custa caro.
+
 ## O protocolo de verificação de dez minutos
 ### Qual é o protocolo de dez minutos que separa um número confiável de um chute bem-vestido?
 Não existe método que elimine o erro. Existe método que o encontra antes da reunião. Quatro checagens, dez minutos, na seguinte ordem:

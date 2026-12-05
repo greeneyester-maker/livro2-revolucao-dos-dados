@@ -7,6 +7,16 @@
 Você fecha este livro — ou melhor, fecha a tela — e é segunda-feira, nove da manhã. A caixa de e-mails está cheia, a reunião de resultado é quarta, e o comunicado de demissões da sua empresa ainda não chegou. Ou já chegou. A pergunta que fica não é "o futuro vai ser assim?". É: **o que eu faço primeiro?** Este capítulo é a resposta. Não em teoria — em três movimentos de trinta dias cada um, dando noventa dias de trabalho visível. Se você fizer só o primeiro, já estará à frente da maior parte do mercado. Se fizer os três, você terá mudado de patamar — e de faixa salarial — antes que a próxima onda chegue.
 
 ---
+## O que fazer antes de qualquer movimento
+
+### Antes do dia 1, o que conferir para o plano não virar mais uma lista?
+
+Antes de marcar a primeira tarefa, três conferências. A primeira é o inventário honesto: o que a sua equipe entrega hoje, quem consome, e o que aconteceria se parasse. A maior parte das pessoas descobre, nessa hora, que metade do que produz não tem consumidor identificado — e essa metade é o primeiro lugar para cortar, antes de qualquer curso.
+
+A segunda conferência é a Medida da sem(mês): qual número você vai olhar daqui a noventa dias para saber se funcionou? Sem medida, plano vira boa intenção com data. Com medida, plano vira projeto — e projeto tem dono, prazo e revisão.
+
+A terceira é a pergunta incômoda: se você fizesse apenas um dos três movimentos, qual seria? A resposta certa é quase sempre o Movimento 1 — diagnosticar. Não porque fundação e amplitude não importem, mas porque diagnósticar é o que evita construir o fundamento errado com esforço de herói.
+
 ## Movimento 1 (dias 1 a 30): diagnosticar antes de remédio
 ### O que diagnosticar nos primeiros trinta dias — e por que diagnosticar antes de remediar?
 Sem diagnóstico, todo plano é ansiedade com cronograma. Quatro levantamentos, uma tarde cada:
@@ -31,6 +41,18 @@ Nenhuma dessas entregas pede orçamento, ferramenta nova ou aprovação de comit
 3. **Um agente interno governado:** escolha UMA tarefa repetitiva sua e monte um fluxo com entrada verificada, saída auditada e trava de segurança. Dentro do perímetro aprovado pela sua empresa. (Capítulo 9.)
 4. **Uma Grande Ideia por análise:** a partir de agora, nenhuma entrega sua sai sem a frase que carrega ponto de vista, consequência e ação. (Capítulo 5.)
 ---
+## O plano não sobrevive ao primeiro mês sem proteção
+
+### Se o plano não sobrevive ao primeiro mês, o que protege ele?
+
+Plano de noventa dias morre por três causas, e nenhuma é falta de vontade. A primeira é a semana que explode: entra um projeto urgente, uma auditoria, uma mudança de diretoria, e a sua hora marcada some. A proteção é agendar a hora antes — trinta minutos, no mesmo horário, toda semana, como reunião de time. Hora não marcada é hora doada.
+
+A segunda causa é a solidão. Plano que ninguém sabe que existe é plano que ninguém defende. A proteção é contar a uma pessoa — um colega, o chefe, alguém do time — e pedir que pergunte dele daqui a trinta dias. Contar em voz alta transforma intenção em compromisso.
+
+A terceira causa é a métrica errada. Se você medir esforço ("fiz duas horas de curso"), vai colher esforço. Se medir resultado ("uma definição certificada e um consumidor apontado"), vai colher resultado. A proteção é escolher a medida antes de começar — e escrevê-la onde você veja todo dia.
+
+Nada disso é motivação. É proteção de projeto, que é o que separa um plano de uma promessa de ano novo.
+
 ## Como medir se está funcionando
 ### Como medir se o plano está funcionando — sem enganar a si mesmo?
 Planos sem medida viram boa intenção com data. Quatro indicadores, todos contáveis:

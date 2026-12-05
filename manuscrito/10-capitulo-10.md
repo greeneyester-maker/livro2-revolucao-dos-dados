@@ -23,6 +23,16 @@ E tem uma evidência bonita de como a coisa funciona na prática. O Índice Econ
 **Dente 3 — narrativa executiva.** Uma frase que carrega ponto de vista, consequência e ação. O relatório pode ter cinquenta páginas; a decisão acontece na frase. Quem escreve a frase, pauta a reunião.
 A soma dos três com a sua barra vertical (modelagem, SQL, qualidade) é um perfil que a máquina não copia — porque máquina não tem domínio vivido, não responde por decisão e não senta na reunião.
 ---
+## O dente que a máquina não pode ter
+
+### Se a máquina pode ter qualquer dente técnico, qual é o que sobra?
+
+Yoshua Bengio — um dos três pais da IA moderna, o cientista mais citado do mundo na área — deu em 2025 o conselho de carreira mais direto que ouvi nos últimos anos. Perguntado o que ensinar ao neto de quatro anos, respondeu: trabalhe no ser humano que você pode se tornar. E completou: se eu estiver num hospital, eu quero um ser humano segurando a minha mão enquanto estou ansioso ou com dor. O toque humano vai valer cada vez mais.
+
+Leia isso como quem lê um mapa do mercado. Bengio não disse "aprenda a programar". Disse que a parte de nós que persiste é justamente a que não se terceiriza: cuidar, explicar, sustentar uma decisão, estar presente. Para o profissional de BI, a tradução é esta: a máquina terá todos os dentes técnicos que existirem. O dente que ela não pode ter é o de responder por alguém — assinar embaixo, olhar no olho, dizer "eu Confiro".
+
+É por isso que o pente deste livro não é uma lista de cursos. É uma lista de responsabilidades que você assume — e cada dente que você adiciona é mais uma responsabilidade que a empresa pode te dar.
+
 ## Como escolher seus dentes sem se dispersar
 ### Como escolher os seus dentes sem virar um catálogo de cursos?
 Três critérios, nessa ordem:
@@ -32,6 +42,16 @@ Três critérios, nessa ordem:
 E um aviso de quem caminha há mais de uma década: **cuidado com a dispersão.** Uma coleção de dez certificados e nenhuma profundidade não é pente — é sorte grande, e sorte grande não é estratégia. Melhor dois dentes fundos que quatro atrofiados. Hassabis, o CEO do Google DeepMind, deu o conselho mais direto do livro 2, na conversa que citamos no capítulo 2: *combine as ferramentas com outro domínio no qual você já é especialista.* A máquina é o fermento. O pão é o seu domínio.
 
 ---
+## O dente se prova no pedido, não no curso
+
+### Como saber se um dente está funcionando antes de terminar o curso?
+
+Um dente só vale quando alguém pede por ele. Não quando você termina o certificado — quando um colega diz "você pode dar uma olhada nisso?" num assunto que, três meses antes, teria ido para outra pessoa. O pedido é a prova do mercado interno; o certificado é apenas a sua.
+
+Existe um teste simples, e ele cabe numa semana. Escolha o dente que você quer construir e ofereça uma coisa concreta a alguém: uma revisão de dez minutos no SQL de um colega, uma leitura de margem de um relatório, uma conversa de vinte minutos com a área comercial. Se a pessoa aceitar e voltar, o dente está nascendo. Se ninguém aceitar, você escolheu um dente que a sua empresa não usa — e é melhor descobrir isso numa conversa do que num ano de curso.
+
+O dente também se prova no tempo. Um dente de verdade aparece na sua conversa de corredor seis meses depois, sem você ter pensado nele. Você usa a palavra "cobertura" sem precisar parar para lembrar o que significa. Essa naturalidade é o sinal de que a barra horizontal endureceu — e ela só vem de uso, não de estudo.
+
 ## Da Minha Trajetória
 **A PONTE**
 Durante boa parte da minha carreira, eu fui a ponte entre TI e negócio: traduzia necessidade comercial em requisito de informação.

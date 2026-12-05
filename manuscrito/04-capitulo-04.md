@@ -4,7 +4,7 @@
 ---
 ## A cena que se repete em toda empresa
 ### Quando você recebe um dashboard pronto, qual é a primeira pergunta que você faz sobre a base?
-A reunião de resultado começa com um dashboard impecável. Três cards, duas linhas de tendência, um número em destaque: faturamento do mês, 4% acima do plano. O painel é bonito, carrega rápido e foi montado por um agente em uma tarde. Ninguém discute o visual. Discutem o número — porque o diretor comercial tem outra planilha, e ela não bate. A origem da divergência não é erro de cálculo. É a base: o painel lê uma tabela plana, sem grão definido, em que cada linha de pedido se repete para cada item da nota fiscal. Some uma vez, some três. O faturamento aparece inflado — e ninguém percebe, porque o número continua plausível e o dashboard continua bonito.
+A reunião de resultado começa com um dashboard impecável. Três cards, duas linhas de tendência, um número em destaque: faturamento do mês, 4% acima do plano. O painel é bonito, carrega rápido e foi montado por um agente em uma tarde. Ninguém discute o visual. Discutem o número — porque o diretor comercial tem outra planilha, e ela não bate. A resposta curta para a pergunta que abre o estudo: a primeira pergunta é sempre *"qual é o grão dessa tabela?"* — uma linha representa o quê? Quem não pergunta isso, pergunta pela cor do gráfico. A origem da divergência não é erro de cálculo. É a base: o painel lê uma tabela plana, sem grão definido, em que cada linha de pedido se repete para cada item da nota fiscal. Some uma vez, some três. O faturamento aparece inflado — e ninguém percebe, porque o número continua plausível e o dashboard continua bonito.
 
 O júnior não foi preguiçoso. Ele foi moderno. O problema é que ele não tinha o que este estudo inteiro defende: **músculo próprio.** A resposta curta para a pergunta que abre o bloco: a primeira pergunta é sempre *"qual é o grão dessa tabela?"* — uma linha representa o quê? Quem não pergunta isso, pergunta pela cor do gráfico.
 ---
@@ -16,6 +16,16 @@ O segundo é o **SQL analítico**. SQL não morreu. Em 2026, uma varredura de mi
 
 O quarto é **qualidade de dados e auditoria**: o hábito de desconfiar antes de crer. Conferir o número contra uma amostra manual, contra outro sistema, contra a realidade física. Como vimos no Estudo 1, o estudo do MIT (2025) concluiu que cerca de 95% dos pilotos corporativos de IA não entregam retorno mensurável — e a causa principal não é o modelo. É dado, integração e fluxo. Onde a qualidade falta, a máquina falha mais caro, porque falha mais rápido.
 ---
+## O erro que o agente não comete
+
+### Se a máquina escreve a query, qual é o erro que sobra para você?
+
+É tentador pensar que, com a máquina escrevendo o código, os erros técnicos acabaram. Aconteceu o contrário: eles mudaram de espécie. O erro de sintaxe morreu — a máquina não erra sintaxe. O erro de lógica também diminuiu. O que sobrou, e se multiplicou, é o erro de significado: a consulta que roda, devolve um número plausível e responde à pergunta errada.
+
+O caso clássico é a junção pela coluna errada de produto: duas tabelas, uma chave que parece certa, e um resultado que infla silenciosamente porque cada pedido se repete para cada item da nota. A query funciona. O número está errado. E ele está errado de um jeito que só quem conhece o negócio percebe — porque o teste não é técnico, é de realidade: esse número poderia ser verdade?
+
+Por isso a barra vertical não é sobre saber escrever SQL. É sobre saber onde o número pode estar escondendo um erro — e essa habilidade não se delega, porque ela vive no encontro entre o dado e o negócio. A máquina escreve a consulta. Você assina o significado.
+
 ## Por que a máquina pressupõe — e não substitui — esses fundamentos
 ### Se você multiplicasse a sua arquitetura atual por mil agentes amanhã, o que viria de volta?
 A dbt Labs, uma das empresas que definiram a engenharia de analytics moderna, publicou em 2025 um texto com um título que deveria estar na parede de todo time de dados: *Why your AI will fail without a semantic layer* — "por que sua IA vai falhar sem uma camada semântica". O argumento: os agentes acertam mais quando as entidades e relações já estão definidas, em vez de inferidas de tabelas brutas. Em outras palavras: a qualidade do que a máquina entrega é limitada pela qualidade do que você construiu antes. Ela multiplica a sua arquitetura — inclusive os seus erros. Uma fundação de 5 multiplicada por mil agentes devolve 5.000; uma fundação de 90 devolve 90.000. O agente é alavanca, não fonte.

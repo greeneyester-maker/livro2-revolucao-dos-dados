@@ -14,6 +14,16 @@ Vou ser direto, porque você merece: este livro não pode tornar você insubstit
 **3. Ensine alguém.** A melhor forma de saber se você entendeu é tentar explicar para um colega em cinco minutos. Se você não consegue, o conceito não é seu ainda — é do livro. Ensinar também é o atalho mais rápido para a barra horizontal: quem ensina, conversa.
 **4. Meça e repita.** Os quatro indicadores do capítulo 11 — números auditados, definições vivas, ações geradas, tempo de "me traz". Meça por noventa dias. O que não é medido volta ao estado anterior sem avisar.
 ---
+## A prática não é o que você sabe — é o que você faz na segunda
+
+### Se a prática é o que importa, por que ela é a primeira coisa que sai da agenda?
+
+Existe uma diferença entre ler e praticar, e ela tem data de validade. O que você leu neste libro vai evaporar em semanas se não encontrar uma tarefa real onde pousar. A prática não é uma etapa depois do livro: é o próprio livro, na forma de uma segunda-feira.
+
+A regra que torna isso concreto: nada entra na sua rotina sem um consumidor. Uma definição de métrica sem painel apontando para ela é documento. Um protocolo de verificação sem reunião onde ele roda é teoria. Uma conversa com outra área sem pergunta preparada é café. O consumidor é o que transforma conhecimento em ofício — e ele é sempre uma pessoa, com nome, que espera algo de você amanhã.
+
+E a prática tem um inimigo específico, que mora na sua própria cabeça: a sensação de que poderia estar fazendo algo mais avançado. Não podia. O avançado sem fundamento é o que este livro inteiro tentou desesperadamente evitar. A prática do básico bem-feito é o que sobra quando a euforia passa.
+
 ## Uma biblioteca mínima, na ordem certa
 ### Qual é a biblioteca mínima — e em que ordem ler?
 Se você quer ler além deste livro, comece pelos clássicos que sobreviveram a todas as ondas de tecnologia — e depois vá para os relatórios que mostram o mercado se movendo:
@@ -38,6 +48,10 @@ Se você quer ler além deste livro, comece pelos clássicos que sobreviveram a 
 ## Como acompanhar o mercado sem enlouquecer
 ### Como acompanhar o mercado sem enlouquecer — nem surtar?
 Uma hora por semana basta. Sugestão de rotina: segunda-feira, trinta minutos — três manchetes do seu setor, um relatório novo na sua área, um anúncio de vaga na sua região. Anote o que muda. Em seis meses, você terá um mapa do mercado que a maioria das pessoas não tem — porque a maioria consome notícia, não mapeamento.
+
+A rotina tem três paradas fixas, e a primeira é a fonte primária: um relatório, um ensaio, uma declaração na origem, lida com a pergunta "o que isso muda na minha mesa?" no lugar de "o que isso significa para o mundo?". Resumo de rede social não é fonte — é eco. A segunda parada é a sua própria empresa: o que a sua diretoria está pedindo, o que o RH está contratando, o que o time ao lado está resolvendo. O único mercado que paga o seu salário é o que você frequenta, e ele emite sinais muito antes de qualquer relatório.
+
+A terceira parada é a conversa fora do seu time: uma por semana, meia hora, com alguém de outra área. É de lá que sai o vocabulário que abre porta, o problema que você não sabia que existia e, de vez em quando, o próximo dente do seu pente. Meia hora de leitura por semana, uma conversa por semana, e você está mais informado que a maioria do mercado — sem ter virado refém de notícia.
 ---
 ## Da Minha Trajetória
 **O MANUAL QUE EU GOSTARIA DE TER LIDO**

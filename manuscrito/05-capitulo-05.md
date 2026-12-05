@@ -4,7 +4,7 @@
 ---
 ## A reunião de onze minutos
 ### Se a sua análise é tecnicamente impecável, por que ela pode morrer na sala?
-Um analista apresenta seu trabalho. Vinte minutos de método, dez slides, quatro gráficos, uma constatação técnica impecável: "o custo de aquisição subiu 18% no canal digital." O diretor comercial escuta em silêncio, olha para o analista e pergunta: "e daí?" O analista não sabe responder. Não por falta de dado — por falta de consequência. Ele descreveu o que aconteceu. Não disse o que está em jogo, nem o que fazer. A reunião acabou sem decisão, e o trabalho — que era bom — morreu na sala. Esse fenômeno tem nome: o abismo entre a análise e a decisão. A barra horizontal do seu T é a ponte sobre esse abismo. E ela é, hoje, mais escassa do que a técnica.
+Um analista apresenta seu trabalho. Vinte minutos de método, dez slides, quatro gráficos, uma constatação técnica impecável: "o custo de aquisição subiu 18% no canal digital." O diretor comercial escuta em silêncio, olha para o analista e pergunta: "e daí?" O silêncio que se segue é o som mais caro do mercado de trabalho: ele não está dizendo que o número está errado — está dizendo que o número não é dele. O analista fez o trabalho de analista e esqueceu o trabalho de tradutor, que é o que a diretoria realmente consome. O analista não sabe responder. Não por falta de dado — por falta de consequência. Ele descreveu o que aconteceu. Não disse o que está em jogo, nem o que fazer. A reunião acabou sem decisão, e o trabalho — que era bom — morreu na sala. Esse fenômeno tem nome: o abismo entre a análise e a decisão. A barra horizontal do seu T é a ponte sobre esse abismo. E ela é, hoje, mais escassa do que a técnica.
 
 ---
 ## A diretoria não decide em dados — decide em consequência
@@ -13,6 +13,16 @@ Quem decide pensa em dinheiro, risco e tempo. Pensa em margem que some, em ruptu
 
 Por isso a barra horizontal começa com uma tradução. O primeiro movimento é começar pela Grande Ideia em uma frase: uma frase afirmativa, com ponto de vista, o que está em jogo e uma chamada à ação. Não "Análise de Vendas do T3" — algo como "as vendas do canal B2B caíram 18% no trimestre por uma mudança na política de crédito, e precisamos reverter antes do fechamento do ano." O segundo é dizer o que está em jogo em dinheiro: converter o achado em reais, em pontos de margem, em clientes — e, quando o número exato não existir, trazer a ordem de grandeza com a premissa declarada, porque diretoria prefere aproximação honesta a precisão irrelevante. O terceiro é propor uma ação com dono e prazo: quem faz o quê, até quando. Uma análise sem proposta de ação é um mapa sem destino.
 ---
+## As três moedas da diretoria
+
+### Se a diretoria fala uma língua estrangeira, qual é o dicionário dela?
+
+Existem apenas três moedas na mesa de quem decide: dinheiro, risco e tempo. Todo pedido que chega a um diretor é uma dessas três coisas — ou é ruído. "O custo de aquisição subiu 18%" é uma frase sem moeda. "O custo de aquisição subiu 18%, o que representa R$ 2,3 milhões por trimestre, e inverte a tendência dos últimos seis meses" é uma frase com dinheiro, contexto e risco. A informação é a mesma. O valor de mercado dela, não.
+
+A moeda tempo é a mais esquecida. Um diretor que abre o seu relatório está gastando um bem que ele não renova: os minutos do dia dele. Cada minuto mal gasto é um minuto que ele não passou com cliente, com o time ou com a estratégia. Quando você respeita o tempo dele — cortando metade dos slides e dobrando a clareza —, você está pagando na moeda mais escassa da empresa. E isso se nota mais rápido do que qualquer gráfico bonito.
+
+A moeda risco é a que compra a sua reputação. Dizer "este número tem 5% de chance de estar errado por causa da janela de dados, e aqui está o que fizemos para reduzir" parece fraqueza. É o oposto: é a prova de que você sabe onde o número pode estar errado. Quem declara o risco do próprio número conquista o direito de ser acreditado nos outros.
+
 ## O vocabulário que abre portas
 ### Qual vocabulário separa quem é traduzido de quem traduz?
 Você não precisa ser especialista em cada área. Precisa ser fluente o suficiente para não ser tradutor de ninguém. Algumas palavras que fazem a diretoria parar e escutar:
@@ -22,6 +32,16 @@ Você não precisa ser especialista em cada área. Precisa ser fluente o suficie
 - **Gente e risco:** capacidade do time, risco regulatório, risco reputacional, custo da rotatividade.
 Uma dica que aprendi na prática: anote, por uma semana inteira, cada termo desses que você ouvir em reunião e não entender. No fim da semana, você terá uma lista de estudo sob medida para a sua empresa — muito melhor que qualquer curso genérico.
 ---
+## A reunião antes da reunião
+
+### Se a diretoria decide antes da reunião, quando você deveria ter conversado?
+
+A parte mais importante da sua apresentação não acontece na apresentação. Acontece cinco dias antes, num corredor, com duas pessoas: quem vai decidir e quem vai falar primeiro. Se você chega na sala com a análise pronta e sem ter conversado com ninguém, você está apresentando um filme que o diretor ainda não viu o trailer — e trailer é o que faz as pessoas irem ao cinema.
+
+O movimento é simples e quase ninguém faz. Três dias antes, leve a Grande Ideia para a pessoa que vai decidir e pergunte: "isso faz sentido para você, ou estou perdendo algo?" Se fizer sentido, você entra na sala com um aliado. Se não fizer, você descobriu o objeção antes — e objeção descoberta antes é ajuste de rota; descoberta na sala, é constrangimento.
+
+Na Stanley Black & Decker, eu aprendi isso da forma difícil: uma recomendação que ninguém tinha visto antes da reunião virou quinze minutos de silêncio e um "vamos analisar". A mesma recomendação, levada em conversa três dias antes, entrou na pauta com dois apoios e saiu aprovada. Não era o número que tinha mudado. Era o caminho até ele.
+
 ## Como a máquina ajuda a ponte — e onde ela cai
 ### O que a máquina pode fazer pela sua ponte com a diretoria — e onde ela cai?
 A barra horizontal tem um ingrediente que nenhum prompt tem: **a realidade da sua empresa.** A máquina nunca sentou na reunião em que o diretor disse que a linha X não se sustenta. Ela não sabe que o CEO já decidiu, em particular, encerrar o projeto. Esse tipo de contexto só existe nas conversas — e são exatamente elas que fazem uma análise virar decisão. O que a máquina faz bem, nesse terreno: simular objeções antes da reunião ("liste as cinco perguntas mais difíceis que um cético faria a esta análise"), traduzir jargão técnico para linguagem de negócio, adaptar a mesma história para audiências diferentes. O que ela não faz: sentir a sala. Isso é você.
@@ -60,8 +80,11 @@ A estrutura era minha. Mas o insight era construído a quatro mãos, em conversa
 ---
 ## Como responderia?
 
+*Pergunta para você: O que a diretoria está comprando quando pede o seu número — e o que ela comprava antes?*
 
+*Pergunta para você: Quais são os três movimentos que transformam um achado em consequência?*
 
+*Pergunta para você: Onde a máquina ajuda a ponte com a diretoria — e onde ela cai?*
 
 ---
 
