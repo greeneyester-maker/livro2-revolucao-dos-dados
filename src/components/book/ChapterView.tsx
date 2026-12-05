@@ -1,5 +1,5 @@
-import { ArrowLeft, ArrowRight, BookOpenCheck, Check, Circle, Clock3, Eye, ExternalLink, FileText, HeartHandshake, Lock, Star } from "lucide-react";
-import { useState } from "react";
+import { ArrowLeft, ArrowRight, BookOpenCheck, Check, Circle, Clock3, Eye, EyeOff, ExternalLink, FileText, HeartHandshake, Lock, Star } from "lucide-react";
+import { useEffect, useState } from "react";
 import type { BookBlock, Chapter, GlossaryEntry } from "@/data/types";
 import { Badge } from "@/components/ui/badge";
 import { Button, buttonVariants } from "@/components/ui/button";
@@ -267,7 +267,12 @@ function FocusBox({
 }) {
   const focus = useFocusMode();
   const [revealed, setRevealed] = useState(false);
-  if (!focus || revealed) {
+  // ao desligar/religar o modo foco pelo cabecalho, o estado individual volta ao
+  // padrao (tudo recolhido) - senao o botao principal parecia perder a funcao
+  useEffect(() => {
+    if (!focus) setRevealed(false);
+  }, [focus]);
+  if (!focus) {
     return (
       <BoxCard
         block={block}
@@ -276,6 +281,30 @@ function FocusBox({
         onToggleCheck={onToggleCheck}
         onOpenGlossary={onOpenGlossary}
       />
+    );
+  }
+  if (revealed) {
+    return (
+      <div id={block.id} className="scroll-mt-24">
+        <BoxCard
+          block={block}
+          glossary={glossary}
+          checked={checked}
+          onToggleCheck={onToggleCheck}
+          onOpenGlossary={onOpenGlossary}
+        />
+        <div className="mt-1.5 flex justify-end">
+          <Button
+            variant="ghost"
+            size="sm"
+            className="gap-1.5 text-xs text-muted-foreground"
+            onClick={() => setRevealed(false)}
+          >
+            <EyeOff className="h-3.5 w-3.5" />
+            Ocultar quadro
+          </Button>
+        </div>
+      </div>
     );
   }
   return (
