@@ -303,6 +303,23 @@ function BlockRenderer({
   onOpenGlossary: (term: string) => void;
 }) {
   switch (block.type) {
+    case "recap":
+      return (
+        <div id={block.id} className="scroll-mt-24">
+          <div className="flex gap-2.5">
+            <span
+              aria-hidden="true"
+              className="mt-[0.35em] h-1.5 w-1.5 shrink-0 rounded-full bg-primary"
+            />
+            <div className="min-w-0 flex-1">
+              <p className="text-[0.98em] font-medium leading-relaxed text-foreground">
+                {block.text}
+              </p>
+              <AnswerBox storageKey={chapterId + "-" + block.id} />
+            </div>
+          </div>
+        </div>
+      );
     case "heading":
       if (isQuestionHeading(block.text)) {
         if (block.level >= 3) {

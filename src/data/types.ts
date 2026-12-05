@@ -1,4 +1,4 @@
-﻿export type BoxCategory =
+export type BoxCategory =
   | "caso"
   | "trajetoria"
   | "ia"
@@ -28,6 +28,7 @@ export interface Checklist {
 
 export type BookBlock =
   | { type: "heading"; id: string; level: number; text: string }
+  | { type: "recap"; id: string; text: string; storageKey: string }
   | { type: "paragraph"; id: string; text: string }
   | { type: "quote"; id: string; text: string }
   | { type: "list"; id: string; items: string[] }

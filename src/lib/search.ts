@@ -5,7 +5,7 @@ export interface SearchHit {
   chapterId: string;
   chapterLabel: string;
   blockId: string;
-  kind: "chapter" | "box" | "paragraph" | "heading" | "list" | "quote" | "figure" | "question" | "glossary";
+  kind: "chapter" | "box" | "paragraph" | "heading" | "list" | "quote" | "figure" | "question" | "glossary" | "recap";
   title: string;
   snippet: string;
   score: number;
@@ -25,6 +25,7 @@ function blockTexts(bl: BookBlock): string[] {
     case "heading":
     case "paragraph":
     case "quote":
+    case "recap":
       return [bl.text];
     case "list":
       return bl.items;
