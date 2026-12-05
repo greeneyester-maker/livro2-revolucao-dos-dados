@@ -53,11 +53,29 @@ Meu primeiro livro, *Desvendando o Mundo da Análise de Dados*, conta os cases d
 
 ---
 
+## O mapa desta viagem
+
+Onze estudos, uma pergunta: *o que fazer, na prática, quando a máquina faz o que eu fazia?* O livro caminha em quatro tempos, e cada estudo responde ao anterior.
+
+O **primeiro tempo** é o diagnóstico. O Estudo 1 mostra o que está acontecendo no mercado brasileiro, com números; o Estudo 2 reúne o que dizem os líderes que constroem a IA — e o que eles pedem, de concreto, em vez do que profetizam.
+
+O **segundo tempo** é o ofício. O Estudo 3 explica o que a máquinaabsorveu do seu trabalho e o que ela não faz; os Estudos 4 e 5 são as duas barras do perfil — o fundamento técnico que ela pressupõe e a linguagem de negócio que ela não entende.
+
+O **terceiro tempo** é o chão de fábrica. O Estudo 6 mostra por que a mesma pergunta dá três respostas e como a camada semântica acaba com a briga; o 7 trata da confiança e da alucinação analítica; o 8 é a economia da atenção — por que publicar mais pode diminuir a sua influência; o 9 é a soberania dos dados.
+
+O **quarto tempo** é você. O Estudo 10 descreve o profissional que ninguém substitui; o 11 é o mapa de ação, com o que fazer na segunda-feira. O Estudo Final fecha com o compromisso.
+
+Nada aqui é artigo solto: cada estudo abre dizendo de onde você vem e fecha dizendo para onde vai.
+
+## Uma nota sobre datas
+
+Este livro foi escrito em 2026 e todos os números, estudos e declarações têm fonte e data nas Referêses de cada estudo. Onde um dado é fortemente dependente de tempo — taxa de corte, porcentual de código gerado por IA, índice de adoção —, o texto diz o ano da medição. Se você estiver lendo em 2028 ou 2030, trate esses números como retrato de um momento, não como verdade permanente: o argumento do livro depende muito mais da estrutura (o que a máquina faz e o que ela não faz) do que da fotografia. O Glossário e o Estudo 11 são as partes mais duráveis.
+
 ## Como este livro funciona
 
 Cada estudo se abre com uma cena — real quando o relato é meu, hipotética quando é montada a partir do que vejo no mercado — e com um quadro OBJETIVO, que diz em uma frase o que você vai dominar ao final daquela leitura. O corpo é dividido em seções com perguntas-chave numeradas antes de cada bloco, e os parágrafos vêm numerados na margem, para você citar e discutir com o seu time. Ao fim de cada estudo, o quadro Como responderia? reúne três perguntas de recapitulação, amarradas aos parágrafos-chave.
 
-Você também vai encontrar os quadros que já conhece do livro 1: **Da Minha Trajetória** (situações reais da minha carreira, sempre fechadas com a conexão ao estudo), **Caso Ilustrativo (Hipotético)** (um exemplo de mercado, com problema, erro, virada e lição), **IA em Ação** (como a máquina acelera aquela etapa — e onde ela para), **Desafio do Analista** (um exercício prático, com checklist) e **Referências** (as fontes que embasam cada afirmação — relatórios, estudos e declarações reais, todos verificáveis). Termos com asterisco (*) estão explicados no glossário ao final.
+Você também vai encontrar os quadros que já conhece do livro 1: **Da Minha Trajetória** (situações reais da minha carreira, sempre fechadas com a conexão ao estudo), **Caso Ilustrativo (Hipotético)** (um exemplo de mercado, com problema, erro, virada e lição), **IA em Ação** (como a máquina acelera aquela etapa — e onde ela para), **Desafio do Analista** (um exercício prático, com checklist) e **Referências** (as fontes que embasam cada afirmação — relatórios, estudos e declarações reais, todos verificáveis). Os termos difíceis aparecem **sublinhados em verde**: passe o mouse (ou toque) para ver a explicação sem sair da página, e consulte o **Glossário** completo no final. Nomes de empresas também têm etiqueta.
 
 A leitura não precisa ser longa para ser profunda. Prefira um capítulo por semana, faça o desafio, discuta com alguém da sua equipe. Livro que não gera conversa é apenas papel com tinta.
 
