@@ -92,6 +92,13 @@ const CATEGORY: Record<
     chip: "bg-accent text-accent-foreground",
     ring: "text-primary",
   },
+  recapitulacao: {
+    icon: ListOrdered,
+    label: "Recapitulação",
+    accent: "border-l-primary",
+    chip: "bg-accent text-accent-foreground",
+    ring: "text-primary",
+  },
   citacao: {
     icon: Quote,
     label: "Citação",

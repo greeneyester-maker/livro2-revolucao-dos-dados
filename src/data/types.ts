@@ -1,5 +1,6 @@
 export type BoxCategory =
   | "caso"
+  | "recapitulacao"
   | "trajetoria"
   | "ia"
   | "desafio"
