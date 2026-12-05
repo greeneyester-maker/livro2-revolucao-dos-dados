@@ -468,7 +468,7 @@ function BlockRenderer({
             <li key={i} className="flex gap-3">
               <span className="mt-[0.55em] h-1.5 w-1.5 shrink-0 rounded-full bg-primary" />
               <span>
-                <RichText text={item} glossary={glossary} onOpenGlossary={onOpenGlossary} />
+                <RichText text={item} glossary={glossary} onOpenGlossary={onOpenGlossary} boldLead={!/^\d+\.\s/.test(item)} />
               </span>
             </li>
           ))}
