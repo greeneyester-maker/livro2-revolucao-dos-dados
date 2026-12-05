@@ -215,7 +215,7 @@ function AnswerBox({ storageKey }: { storageKey: string }) {
           }
         }}
         rows={1}
-        aria-label="Anote sua resposta antes de ler"
+        aria-label="Anote sua resposta depois de ler"
         placeholder="Anote sua resposta depois de ler..."
         className="w-full min-h-[1.6em] resize-none overflow-hidden border-0 bg-transparent p-0 text-sm leading-relaxed text-foreground outline-none placeholder:text-muted-foreground/60 focus:ring-0"
       />
