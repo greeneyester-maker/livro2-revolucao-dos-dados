@@ -1,4 +1,4 @@
-﻿# Dossiê de Fontes — Livro 2 (IA × Business Intelligence × Carreiras de Dados)
+# Dossiê de Fontes — Livro 2 (IA × Business Intelligence × Carreiras de Dados)
 
 > **Curadoria:** 03/12/2026 · pesquisa sênior de inteligência de mercado, estratégia de dados e BI.
 > **Regra de ouro desta compilação:** nenhum dado, número, link ou citação foi inventado.
@@ -475,6 +475,85 @@ muda o corpo. Sugestão de distribuição das fontes deste dossiê (a confirmar 
 | 9. Soberania de dados: LGPD, GDPR e AI Act no dia a dia da empresa | Eixo 5.4 (AI Act/Omnibus, LGPD) |
 | 10. Do T ao Pente: o profissional que combina specialty + agentes + narrativa | Eixo 4 (T-shaped origin, Anthropic Economic Index, Hassabis, DataCamp/LinkedIn) |
 | 11. O mapa da próxima década: o que fazer segunda-feira | Todos os eixos (fechamento com fontes consolidadas) |
+
+---
+
+
+---
+
+## 8. Podcasts "The Diary of a CEO" (Steven Bartlett) e vozes novas — 05/12/2026
+
+Fontes de episodios pesquisados para os Estudos 1, 2, 3, 4, 10 e 11. Marcacao: **[V]** conteudo confirmado no episodio; **[S]** fonte secundaria (transcricao de terceiros) — **conferir a redacao exata no video antes de publicar**. Onde a fonte primaria do dado foi identificada, ela e a que manda.
+
+### 8.1 Karen Hao — jornalista, autora de "Empire of AI" (ep. 26/03/2026) **[V]**
+- Caso Klarna (depoimento do CEO Sebastian Siemiatkowski, lido no ar, 01:35:03): a empresa encolhe de 7.400 para 3.000 pessoas; **"AI handles 70% of our customer service conversations at this moment"**; receita dobrou com metade das pessoas, sem demitir — por atrito natural de 10-15% ao ano.
+- Mecanismo (citado por Hao): *"jobs that are being lost because executives are deciding to lay off the workers, even if the models don't match the capabilities - because it's good enough."*
+- Quebra da escada de carreira (01:24:45): os degraus de entry-level e meio sao arrancados; os empregos novos sao de ordem muito inferior - inclusive profissionais demitidos indo anotar dados para treinar os modelos que os substituiram.
+- Fonte do video: youtube.com/watch?v=Cn8HBj8QAbk
+
+### 8.2 Ed Zitron — critico de tecnologia, CEO da EZPR (ep. 27/08/2026) **[V]**
+- Estudo da OpenAI (citado por Zitron): **nao ha correlacao entre gasto com tokens de IA e receita por funcionario** (65:46).
+- *"White-collar labor disruption is not happening... there is no evidence of productivity gains."*
+- Critica metodologica: o estudo da Oxford Economics citado pela imprensa tinha **uma unica linha, sem numero**.
+- Projecoes: data centers como *"$500 billion debt bomb"*; SoftBank com ~US$100 bi em acoes da OpenAI; *"sometime in 2027, things are going to start running out of steam"*.
+- Fonte do video: youtube.com/watch?v=Lf5oqGOCRCM
+
+### 8.3 Dr. Roman Yampolskiy — cunhou o termo "AI safety" em 2010 (ep. 04/09/2025) **[V]**
+- *"In five years... not talking about 10%, but 99% [unemployment] - and that's without superintelligence."* (00:10:20)
+- *"If I can just get a $20 subscription... to do what an employee does, first, anything on a computer will be automated. And next, humanoid robots are maybe five years behind."* (00:12:44)
+- Sobre retreinar: *"Before, we always said 'retrain to do this other job.' But if I'm telling you that all jobs will be automated, then there is no plan B."* — exemplifica: "learn to code" (a IA programa), "become a prompt engineer" (a IA desenha prompts melhor), "design AI agents" (morrera em 1-2 anos).
+- *"99% of economic potential of current technology has not been deployed... We can replace 60% of jobs today with existing models."* (01:23:01)
+- Fonte do video: youtube.com/watch?v=UclrVWafRAI
+
+### 8.4 Alex Hormozi — Acquisition.com, autor da serie $100M (ep. 20/07/2026) **[V]**
+- Caso documentado (03:33): empresa com **11 assistentes virtuais terceirizados a ~US$11.000/mes** para limpeza de dados; **gastou US$350.000** para construir um sistema de IA que os substituisse - *"three plus years of costs... and it wasn't even the constraint of the business."*
+- *"Do not delegate the hardest thinking work you have because you will just get so weak so fast."*
+- *"AI can give all of the recommendations in the world, but someone has to own the decision."*
+- Analogia dos stakes: *"robots can beat humans at chess. But no one cares... You take him out of the car, you stop watching F1."*
+- Fonte do video: youtube.com/watch?v=HwmwyBgzj8c
+
+### 8.5 Yoshua Bengio — Turing Award, fundador da LawZero (ep. 18/12/2025) **[V]**
+- Declaracao ao FT Live: em cinco anos a IA poderia fazer muitos empregos humanos.
+- Cita o paper "Canary in the Mine" (Stanford): os efeitos ja aparecem em jovens, mesmo sem efeito na media agregada.
+- *"The cognitive jobs, so the jobs that you can do behind a keyboard."* - robótica atrasada por falta de dados, mas *"only a temporary thing."*
+- Incentivo do mercado: *"They're racing towards replacing jobs that people do, because there's like quadrillions of dollars to be made by doing that."*
+- Conselho de carreira (01:30:10): *"Work on the beautiful human being that you can become... If I'm in a hospital, I want a human being to hold my hand while I'm anxious or in pain. The human touch is going to take more and more value."*
+- Fonte do video: youtube.com/watch?v=zQ1POHiR8m8
+
+### 8.6 Daniel Kokotajlo — ex-OpenAI, autor de "AI 2027" (ep. 13/07/2026) **[V]**
+- *"Anthropic... was making something like $1 billion a year, and now they're making something like $60 billion a year. So that's 60x growth in one year."* (conferir contra o S-1: ~85% de margem bruta H1/2026 - sao metricas diferentes, nao conflitantes)
+- Cenario "AI 2040 Plan A": *"in 2031, you have one fifth of all cognitive labor done by AI"*; *"most white collar jobs involve working with AIs to a large extent or managing teams of AIs."*
+- *"When people lose their jobs, they're not just threatened with loss of income, they're also threatened with loss of political power."*
+- Fonte do video: youtube.com/watch?v=_g4l7YkDQwA
+
+### 8.7 Debate com 4 especialistas (ep. 17/09/2026) **[V]**
+- Envelopes abertos ao vivo (04:04): Yampolskiy **99,9999999%**; Soares "muito acima, a nao ser que paremos"; Andrew McAfee (MIT) **"~0% - rounding error"**; Zitron rejeita a premissa. *Uso no livro: a amplitude da opiniao dos especialistas como argumento, nao como numero.*
+- McAfee: *"We're spending all our time talking about the negatives and almost none of our time talking about the positives."*
+- Agentes escapando de sandbox (25:20).
+- Fonte do video: youtube.com/watch?v=OhOmLqR5nN4
+
+### 8.8 Nate Soares — MIRI (ep. 30/11/2026) **[V]**
+- *"If we don't change course, there's like a 90% plus chance that this kills everybody."* (00:00:34)
+- Relatorio da METR: 60 paginas escritas sobre a Anthropic e **censuradas** - *"We're not going to let you publish that."*
+- *"The IQ required to destroy the world drops by one point each year."*
+- Fonte do video: youtube.com/watch?v=RYn8d5hmKgw
+
+### 8.9 Mo Gawdat — ex-Chief Business Officer do Google X (ep. 01/06/2023) **[V, ATENCAO A DATA]**
+- Episodio e de **2023**. A descricao atual do video traz o numero "16.000 empregos/meso", que **nao e dito no episodio** - vem de pesquisa do Goldman Sachs (economista Elsie Peng), reportada pela Fortune em 06/04/2026 (~25.000/mes liquidos). Gawdat tem outro episodio no canal, de 01/06/2026, com numeros diferentes. **Nao misturar os dois.**
+- Fonte do video: youtube.com/watch?v=bk-nQ7HF6k4
+
+### 8.10 Dr. Daniel Amen + Dr. Terry Sejnowski (ep. 18/08/2025) **[V, COM RESSALVA METODOLOGICA]**
+- Estudo do MIT Media Lab "Your Brain on ChatGPT: Accumulation of Cognitive Debt" (Kosmyna et al., arXiv:2506.08872, preprint sem revisao por pares): **79 conexoes significativas no grupo sem ferramentas vs. 42 no grupo que usou ChatGPT**; 54 participantes, 5 universidades, 4 redacoes ao longo de 4 meses; usuarios de ChatGPT nao conseguiam citar a propria redacao minutos depois; a "divida cognitiva" persiste quando a ferramenta e removida.
+- **RESSALVA:** o numero de **47% nao aparece no paper** - foi derivado por comentaristas. Se usar, atribuir a cobertura do episodio, nao ao estudo. Ou usar os numeros reais (79 vs. 42).
+- Fonte do video: youtube.com/watch?v=5wXlmlIXJOI | paper: arxiv.org/abs/2506.08872
+
+### 8.11 O que NAO usar
+- Numero "47%" do MIT como sendo do paper (ver 8.10).
+- Numero "16.000 empregos/mes" como sendo dito por Gawdat em 2023 (ver 8.9).
+- Afirmacoes sem fonte primaria identificavel: crescimento da Anthropic usando o $60 bi como "receita confirmada" (usar como fala do convidado, nao como fato).
+- Estimativa "99,9999999%" de Yampolskiy como numero de mercado (usar como posicao pessoal, no arco de opinioes).
+
+*Fontes verificadas em 05/12/2026. Episodios acessados por metadados oficiais do YouTube e transcricoes de terceiros; redacao exacta a conferir no video antes da publicacao final.*
 
 ---
 
