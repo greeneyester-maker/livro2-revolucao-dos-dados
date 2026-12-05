@@ -162,6 +162,21 @@ body {
 }
 
 /* termo de glossário interativo */
+/* iOS: campo com fonte < 16px faz o Safari dar zoom na pagina toda.
+   Regra global de seguranca para nao repetir o bug. */
+input,
+textarea,
+select {
+  font-size: 16px;
+}
+@media (min-width: 640px) {
+  input,
+  textarea,
+  select {
+    font-size: 0.95rem;
+  }
+}
+
 .glossary-term {
   position: relative;
   color: var(--primary);

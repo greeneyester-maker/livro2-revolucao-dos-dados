@@ -74,7 +74,7 @@ export function SearchDialog({ open, onClose, onSelect }: SearchDialogProps) {
               setActive(0);
             }}
             placeholder="Buscar termos, conceitos e trechos em todos os capítulos…"
-            className="h-12 flex-1 bg-transparent text-sm outline-none placeholder:text-muted-foreground"
+            className="h-12 flex-1 bg-transparent text-base outline-none placeholder:text-muted-foreground"
             aria-label="Busca global"
           />
           <Kbd>ESC</Kbd>
